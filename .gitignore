@@ -1,0 +1,19 @@
+venv/
+__pycache__/
+*.py[cod]
+db.sqlite3
+.env
+
+# VS Code
+.vscode/
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Django
+*.log
+media/
+
+# Python
+.pytest_cache/
